@@ -1,9 +1,9 @@
-### A
+# A
 * Algılayıcı : sensor
 * Araç : vehicle
 * Arayüz : interface
 * Arı : drone
-### B
+# B
 * Başlatıcı : launcher
 * Bağlantı : link
 * Bildiri : manifest
@@ -13,10 +13,10 @@
 * Bohça : package
     * yazılım bohçası : software package
     * veri bohçası : data package
-### C
-### Ç
+# C
+# Ç
 * Çizelge : plan, schedule
-### D
+# D
 * Dizge : system
     * İşletim Dizgesi : operating system
 * Denetçi : supervisor
@@ -29,15 +29,15 @@
 * Devinim : motion
 * Deviteç : actuator
 * Döneç : rotor
-### E
+# E
 * Eğitsel : tutorial
 * Eklenti : plugin
 * Eniyileme : optimization
 * Ersi : android
 * Eşgüdüm : coordination
 * Eşgüdümlü : coordinated
-### F
-### G
+# F
+# G
 * Geribesleme : feedback
 * Gezinge : trajectory[1]
 * Gidişizi : trajectory[2]
@@ -50,17 +50,17 @@
 * Güdmenlik : sibernetics
 * Güdüm : control 
 * Güdümcü : controller [1] üst düzeyde kulmanın kiplerinin eşgüdümlü biçimde denetimini yapılması işlemidir. Örneğin kulmanın gidişizini izlemesi için gerekli deviteç girdilerinin hesaplanması.
-### Ğ
-### H
-### I
-### İ
+# Ğ
+# H
+# I
+# İ
 * İleti : message
 * İşlem : operation,
 * İşlemle-mek : hesaplamak
 * İşlemçi : processor 
 * İzlem : strategy
-### J
-### K
+# J
+# K
 * Kalıtım : inheratence
 * Katkıcı : contributor 
 * Kestirim : estimation
@@ -73,33 +73,33 @@
 ##  Kulmansı : robotic
     * Kulmansı kol : robotic arm 
     * Kulmansı Cerrahi : robotic surgery
-### L
-### M
-### N
-### O
-### Ö
+# L
+# M
+# N
+# O
+# Ö
 * Özişler : automatic
 * Özgüdüm : autonomous
-### P
-### R
-### S
+# P
+# R
+# S
 * Saklantı : repository
 * Sayılım : Computing
 * Sayımlama : statistics
 * Sürücü : driver
-### Ş
-### T
+# Ş
+# T
 * Taslak : proje[1]
 * Tasarı : proje[2]
 * Tasarla-mak : projelendirmek
 * Taslam : model
-### U
+# U
 * Uygulam : teknik
 * Uygulambilim : technology
 * Uslam : strategy[2]
-### Ü
-### V
-### Y
+# Ü
+# V
+# Y
 * Yayınla-mak : publish
 * Yonga : chip
 * [Yordam](http://www.nisanyansozluk.com/?k=yordam) : [1] teknik;[bilişim]methot, örneğin class yordamı 
@@ -110,11 +110,11 @@
 * Yöntem : Method 
 * Yöneylem : operational
 * Yörünge : trajectory[4] 
-### Z
+# Z
 
+________
 
-
-### Eksikler 
+# Eksikler 
 * yaw : sapma
 * roll : yatma
 * pitch : ??yunuslama?? [**Eğiklik?**]
