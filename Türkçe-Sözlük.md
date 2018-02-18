@@ -1,4 +1,4 @@
-[link](# Y)
+[link](#Y)
 ### A
 * Algılayıcı : sensor
 * Araç : vehicle
