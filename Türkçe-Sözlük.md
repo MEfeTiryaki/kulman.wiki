@@ -1,3 +1,4 @@
+[link](###Y)
 ### A
 * Algılayıcı : sensor
 * Araç : vehicle
