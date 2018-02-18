@@ -1,0 +1,1 @@
+Kulman Wiki Betiğine hoş geldiniz!!
