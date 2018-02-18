@@ -69,8 +69,8 @@
     * Durum Kestirimci : state estimator
 * Kip : module
 ## Kulman : robot
-    ### Ersi Kulman : android
-* Kulmansı : robotic
+    *Ersi Kulman : android
+##  Kulmansı : robotic
     * Kulmansı kol : robotic arm 
     * Kulmansı Cerrahi : robotic surgery
 ### L
