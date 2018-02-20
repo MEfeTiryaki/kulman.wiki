@@ -1,73 +1,88 @@
 # A
-* Algılayıcı : sensor
-* Araç : vehicle
-* Arayüz : interface
-* Arı : drone
+### Algılayıcı : 
+* Dışarıdan etmenleri algılayıp, bunları yazılım ortamında kullanıla bilir veriye çeviren araçlar 
+* [İng] Sensor
+### Araç 
+* [İng] vehicle
+### Arayüz : 
+* [BS] Bilgisayar ortamında kullanıcı veya dergenin diğer bir dergeyle etkileşimini sağlayan yapı.
+* [Don] Elektronik yada mekanik ögelerin birbiri ile etkileşimini sağlayan ara parça
+* [İng] Interface
+### Arı 
+* [Kul] 4 yada daha fazla döneç ile uçan hava aracı
+* [İng] Drone 
 # B
-* Başlatıcı : launcher
-* Bağlantı : link
-* Bildiri : manifest
-* Bilişim : siber
-* Benzetim : simulation
-* Betik : script
-* Bohça : package
+### Başlatıcı : launcher
+### Bağlantı : link
+### Bildiri : manifest
+### Bilişim : siber
+### Benzetim : simulation
+### Betik 
+* [Gen] Kitap
+* [BS] Kullanıma hazır parçalarını bulunduran belge.
+* [İng] Script
+### Bohça
+* [BS] bir yada birden çok yordamı/veriyi bir araya getirilmesiyle oluşturulan yığınlar
     * yazılım bohçası : software package
     * veri bohçası : data package
+* [İng] Package
 # C
 # Ç
-* Çizelge : plan, schedule
+### Çizelge : plan, schedule
 # D
-* Dizge : system
-    * İşletim Dizgesi : operating system
-* Denetçi : supervisor
-* Denetle-mek : to control
-* Denetleyici : controller [2] alt düzey denetleme işlemi yapan yapıdır. Örneğin deviteç açısının veya hızının denetimi gibi.
-* Derge : program
-* Derle-mek : compile 
-* Derleyici : compiler 
-* Devimsel : dynamic
-* Devinim : motion
-* Deviteç : actuator
-* Döneç : rotor
+# Dizge : system
+* [UyB] Birbiriyle etkileşimli birden çok alt kipten oluşan yapılar.
+    * İşletim Dizgesi : [İng] operating system
+* [İng] system
+## Denetçi : supervisor
+### Denetle-mek : to control
+### Denetleyici : controller [2] alt düzey denetleme işlemi yapan yapıdır. Örneğin deviteç açısının veya hızının denetimi gibi.
+### Derge : program
+### Derle-mek : compile 
+### Derleyici : compiler 
+### Devimsel : dynamic
+### Devinim : motion
+### Deviteç : actuator
+### Döneç : rotor
 # E
-* Eğitsel : tutorial
-* Eklenti : plugin
-* Eniyileme : optimization
-* Ersi : android
-* Eşgüdüm : coordination
-* Eşgüdümlü : coordinated
+### Eğitsel : tutorial
+### Eklenti : plugin
+### Eniyileme : optimization
+### Ersi : android
+### Eşgüdüm : coordination
+### Eşgüdümlü : coordinated
 # F
 # G
-* Geribesleme : feedback
-* Gezinge : trajectory[1]
-* Gidişizi : trajectory[2]
-* Gidimizi : trajectory[3]
+### Geribesleme : feedback
+### Gezinge : trajectory[1]
+### Gidişizi : trajectory[2]
+### Gidimizi : trajectory[3]
      * Gidimizi izleme : trajectory tracking
      * Gidimizi tasarımı : trajectory planing
      * Gidimizi eniyileme : trajectory optimization
-* Güd-mek : to control
-* Güdmen : sibernet
-* Güdmenlik : sibernetics
-* Güdüm : control 
-* Güdümcü : controller [1] üst düzeyde kulmanın kiplerinin eşgüdümlü biçimde denetimini yapılması işlemidir. Örneğin kulmanın gidişizini izlemesi için gerekli deviteç girdilerinin hesaplanması.
+### Güd-mek : to control
+### Güdmen : sibernet
+### Güdmenlik : sibernetics
+### Güdüm : control 
+### Güdümcü : controller [1] üst düzeyde kulmanın kiplerinin eşgüdümlü biçimde denetimini yapılması işlemidir. Örneğin kulmanın gidişizini izlemesi için gerekli deviteç girdilerinin hesaplanması.
 # Ğ
 # H
 # I
 # İ
-* İleti : message
-* İşlem : operation,
-* İşlemle-mek : hesaplamak
-* İşlemçi : processor 
-* İzlem : strategy
+### İleti : message
+### İşlem : operation,
+### İşlemle-mek : hesaplamak
+### İşlemçi : processor 
+### İzlem : strategy
 # J
 # K
-* Kalıtım : inheratence
-* Katkıcı : contributor 
-* Kestirim : estimation
+### Kalıtım : inheratence
+### Katkıcı : contributor 
+### Kestirim : estimation
     * Durum Kestirimi : state estimation
-* Kestirimci : estimator
+### Kestirimci : estimator
     * Durum Kestirimci : state estimator
-* Kip : module
+### Kip : module
 ### Kulman : robot
     *Ersi Kulman : android
 ###  Kulmansı : robotic
@@ -78,38 +93,49 @@
 # N
 # O
 # Ö
-* Özişler : automatic
-* Özgüdüm : autonomous
+### Özişler : automatic
+### Özgüdüm : autonomous
 # P
 # R
 # S
-* Saklantı : repository
-* Sayılım : Computing
-* Sayımlama : statistics
-* Sürücü : driver
+### Saklantı : repository
+### Sayılım : Computing
+### Sayımlama : statistics
+### Sürücü : driver
 # Ş
 # T
-* Taslak : proje[1]
-* Tasarı : proje[2]
-* Tasarla-mak : projelendirmek
-* Taslam : model
+### Taslak : proje[1]
+### Tasarı : proje[2]
+### Tasarla-mak : projelendirmek
+### Taslam : model
 # U
-* Uygulam : teknik
-* Uygulambilim : technology
-* Uslam : strategy[2]
+### Uygulam : teknik
+### Uygulambilim 
+* [Bil] UzBilim ve doğabilim aracılığıyla edinilen bilimsel bilgiyi uygulamaya çevirme bilimi. 
+* [İng] Technology
+### Uslam : strategy[2]
+### Usbilim
+* [Bil] Önermelerin tutarlılığı ile çıkarımların geçerliliğini belirleyen kuralları konu edinen bilim. 
+* [İng] Logic
+### Uzbilim
+* [Bil] Biçim, sayı ve çoklukların yapılarını, özelliklerini ve aralarındaki ilişkileri usbilim yoluyla inceleyen ve sayıbilgisi, cebir, uzambilgisi gibi dallara ayrılan bilim 
+* [İng] mathematics
+### Uzambilim
+* [Bil] Uzayda oylumlar, yüzeyler ve çizgiler arası ilişkileri ve bunların özelliklerini inceleyen uzbilim dalı. 
+* [İng] geometry
 # Ü
 # V
 # Y
-* Yayınla-mak : publish
-* Yonga : chip
-* [Yordam](http://www.nisanyansozluk.com/?k=yordam) : [1] teknik;[bilişim]methot, örneğin class yordamı 
+### Yayınla-mak : publish
+### Yonga : chip
+### [Yordam](http://www.nisanyansozluk.com/?k=yordam) : [1] teknik;[bilişim]methot, örneğin class yordamı 
     * altyordam : subroutine
-* [Yordamlık](http://www.tdk.gov.tr/index.php?option=com_bts&view=bts&kategori1=veritbn&kelimesec=349271) : library 
-* Yönbulum : navigation
-* Yönlendirmek : navigate
-* Yöntem : Method 
-* Yöneylem : operational
-* Yörünge : trajectory[4] 
+### [Yordamlık](http://www.tdk.gov.tr/index.php?option=com_bts&view=bts&kategori1=veritbn&kelimesec=349271) : library 
+### Yönbulum : navigation
+### Yönlendirmek : navigate
+### Yöntem : Method 
+### Yöneylem : operational
+### Yörünge : trajectory[4] 
 # Z
 
 ________
