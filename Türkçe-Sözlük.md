@@ -120,7 +120,7 @@
 ### Uzbilim
 * [Bil] Biçim, sayı ve çoklukların yapılarını, özelliklerini ve aralarındaki ilişkileri usbilim yoluyla inceleyen ve sayıbilgisi, cebir, uzambilgisi gibi dallara ayrılan bilim 
 * [İng] mathematics
-### Uzambilim
+### Uzambilim
 * [Bil] Uzayda oylumlar, yüzeyler ve çizgiler arası ilişkileri ve bunların özelliklerini inceleyen uzbilim dalı. 
 * [İng] geometry
 # Ü
