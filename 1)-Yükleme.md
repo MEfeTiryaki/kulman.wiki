@@ -23,6 +23,23 @@ https://stackoverflow.com/questions/13603173/eclipse-installation-and-how-to-run
 
 ## ROS Kinetics
 
+Kaynakları ekle
+```
+sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu $(lsb_release -sc) main" > /etc/apt/sources.list.d/ros-latest.list' 
+```
+Anahtarı ayarla
+```
+sudo apt-key adv --keyserver hkp://ha.pool.sks-keyservers.net:80 --recv-key 421C365BD9FF1F717815A3895523BAEEB01FA116
+```
+Güncelle
+```
+sudo apt-get update
+```
+yüklemeyi başlatmak için 
+```
+sudo apt-get install ros-kinetic-desktop-full
+```
+Bu biraz uzun sürebilir.
 ## Gazebo 
 
 ## Catkin tools
