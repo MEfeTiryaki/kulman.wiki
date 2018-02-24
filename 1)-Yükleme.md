@@ -1,25 +1,7 @@
 # Yükleme
 
-## Ubuntu
-
-## Eclipse
-[Buradan indir](https://www.eclipse.org/downloads/packages/release/Neon/3)
-```
-A Java Runtime Environment (JRE) or Java Development Kit (JDK)
-must be available in order to run Eclipse. No Java virtual machine
-was found after searching the following locations:
-/home/efe/Downloads/eclipse/jre/bin/java
-java in your current PATH
-```
-
-```
-    sudo add-apt-repository ppa:webupd8team/java
-    sudo apt-get update
-sudo apt-get install oracle-java8-installer
-
-```
-Eclipse'i terminalde açabilmek için gerekli adımlar.
-https://stackoverflow.com/questions/13603173/eclipse-installation-and-how-to-run-it-on-ubuntu
+* [Ubuntu]()
+* [Eclipse](https://github.com/Sadetra/kulman/wiki/1.1-Eclipse)
 
 ## ROS Kinetics
 
