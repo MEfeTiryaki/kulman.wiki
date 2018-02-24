@@ -2,6 +2,25 @@
 
 ## Ubuntu
 
+## Eclipse
+[Buradan indir](https://www.eclipse.org/downloads/packages/release/Neon/3)
+```
+A Java Runtime Environment (JRE) or Java Development Kit (JDK)
+must be available in order to run Eclipse. No Java virtual machine
+was found after searching the following locations:
+/home/efe/Downloads/eclipse/jre/bin/java
+java in your current PATH
+```
+
+```
+    sudo add-apt-repository ppa:webupd8team/java
+    sudo apt-get update
+sudo apt-get install oracle-java8-installer
+
+```
+Eclipse'i terminalde açabilmek için gerekli adımlar.
+https://stackoverflow.com/questions/13603173/eclipse-installation-and-how-to-run-it-on-ubuntu
+
 ## ROS Kinetics
 
 ## Gazebo 
@@ -54,6 +73,7 @@ Profile kullanımı.
 ....
 
 ## Github 
+[Yüklemek için](https://www.liquidweb.com/kb/install-git-ubuntu-16-04-lts/)
 ### Git nasıl kullanılır
 ```sh
  mkdir ~/git
