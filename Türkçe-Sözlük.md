@@ -26,6 +26,12 @@
     * yazılım bohçası : software package
     * veri bohçası : data package
 * [İng] Package
+### Bozu
+* [Güd] Bir Dizge üzerine dışarıdan etki eden istenmeyen yada modellenmeyen erkler.
+* [Güd] Taslam içerisinde nicemsel olarak katılmayan bilinmediği varsayılan terimler.
+* [İng] Disturbance
+### Bölütleme
+* [İng] Segmentation
 # C
 # Ç
 ### Çizelge : plan, schedule
@@ -42,7 +48,6 @@
 ### Derleyici : compiler 
 ### Devimsel : dynamic
 ### Devinim : motion
-### Deviteç : actuator
 ### Döneç : rotor
 # E
 ### Eğitsel : tutorial
@@ -51,6 +56,7 @@
 ### Ersi : android
 ### Eşgüdüm : coordination
 ### Eşgüdümlü : coordinated
+### Eyleyici : actuator
 # F
 # G
 ### Geribesleme : feedback
